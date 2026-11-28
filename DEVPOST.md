@@ -6,7 +6,7 @@
 
 **Platform** — Web (Chrome).
 
-[Try Been There](https://hackathon-b4455.web.app) · [Public source code](https://github.com/mainkim/crossroads-hybrid)
+[Try Been There](https://hackathon-b4455.web.app) · [Public source code](https://github.com/mainkim/been-there)
 
 [Watch the 1:29 demo on YouTube](https://youtu.be/K0JbLljk9xA)
 
