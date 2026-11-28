@@ -26,3 +26,5 @@
 
 .hero h1{margin-bottom:18px}
 .hero-purpose{font-size:clamp(17px,1.55vw,23px);line-height:1.42;max-width:29ch;margin:0 0 24px;color:#fffaf2;text-shadow:0 1px 5px #18181b}
+
+.brand small{display:block;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:.06em;margin-top:2px}
