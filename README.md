@@ -1,9 +1,9 @@
-# Crossroads
+# Someone to Ask
 A student considering a semester away can read how three people approached work and study, then leave with one question to ask the registrar and a date to revisit the decision.
 
 [Open the public web app](https://hackathon-b4455.web.app). No sign-in is required.
 
-![Crossroads opening screen](docs/entrance.jpg)
+![Someone to Ask opening screen](docs/entrance.jpg)
 
 ## Verified in the submitted build
 On the public site, the semester-off walkthrough returned a live Firebase cloud response with App Check enforced. At 390 px and 1280 px, the notebook retained its decision after reload and exported a calendar event. Our clean Chrome test reported local inference unavailable; the device-only path displayed a recovery message and kept the editable question. A successful on-device response still needs a compatible Chrome installation.

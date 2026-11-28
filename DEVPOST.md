@@ -1,9 +1,9 @@
-# Crossroads
+# Someone to Ask
 **Elevator pitch** — Take a question you are stuck on, read how three people handled a related choice, and write down what you want to ask a real adviser.
 
 **Platform** — Web (Chrome).
 
-[Try Crossroads](https://hackathon-b4455.web.app) · [Public source code](https://github.com/mainkim/crossroads-hybrid)
+[Try Someone to Ask](https://hackathon-b4455.web.app) · [Public source code](https://github.com/mainkim/crossroads-hybrid)
 
 ### Inspiration
 “Should I take a semester off?” can mean “Can I afford to stay?” or “Will I lose the one class I love?” Students often arrive at a meeting with the first question when the second would get them a more useful answer.
