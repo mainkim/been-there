@@ -18,7 +18,7 @@ function show(){
  document.body.classList.toggle('walking',page==='records');
  if(page==='records') topic=topics.find(item=>item[0]===topicId)||topic||topics[0];
  if(page==='home'){
- view.innerHTML='<section class="hero"><h1>Who’s been<br>here before?</h1><a class="btn" href="#ask">Open the archive →</a></section>';
+ view.innerHTML='<section class="hero"><h1>Who’s been<br>here before?</h1><p class="hero-purpose">Explore three real lives. Find a question to take to your adviser.</p><a class="btn" href="#ask">Start with my decision →</a></section>';
  }else if(page==='ask'){
  view.innerHTML='<div class="eyebrow">The question archive</div><h1>What’s on your mind?</h1><div class="split"><section><h2>Pick a crossroads</h2>'+topics.map(([id,label])=>button(label,'class="row" data-topic="'+id+'"')).join('')+'</section><section><h2>In your own words</h2><form id="find"><label for="concern">What decision are you facing?</label><textarea required maxlength="500" id="concern" placeholder="I’d like to take a semester off and work.">'+escape(concern)+'</textarea><p class="hint">We’ll look for a nearby topic in the eight-part archive. You choose which one fits.</p><button>Find a starting point →</button></form><div aria-live="polite" id="found"></div></section></div>';
  $('#find').onsubmit=e=>{e.preventDefault();concern=$('#concern').value.trim();if(!concern)return;matches=suggest(concern);$('#found').innerHTML='<h3>'+ (matches.length?'Is this close?':'Which feels closest?')+'</h3><p>'+ (matches.length?'These topics share words with your note.':'Your note has no clear match in the archive. Pick any topic to continue.')+'</p>'+topics.filter(t=>!matches.length||matches.includes(t[0])).map(t=>button(t[1],'class="row" data-topic="'+t[0]+'"')).join('')};

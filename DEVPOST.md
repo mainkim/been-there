@@ -1,5 +1,5 @@
 # Someone to Ask
-**Elevator pitch** — Take a question you are stuck on, read how three people handled a related choice, and write down what you want to ask a real adviser.
+**Elevator pitch** — Explore three real lives. Find a question to take to your adviser.
 
 **Platform** — Web (Chrome).
 
@@ -17,16 +17,8 @@ Historical summaries are curated and kept separate from generated questions. The
 ### What changed during the hackathon
 We brought forward the original Korean app’s topic map, source material, decision notebook concept and particle portrait. We rewrote the reader journey in English and built the hybrid question editor, explicit cloud permission, App Check integration, inference-source display and judge walkthrough. The existing prototype and new code are identified in the repository.
 
-### What judges can check
-Compare SDK-reported sources for technical implementation. Follow one decision from note to calendar for design. Compare the opening worry with the specific question a student takes to a registrar for potential impact. To see what makes the hybrid design different, enter a distinctive private detail and enable cloud fallback: the preview drops that detail and retains the selected perspective. A future student pilot would measure whether participants actually ask the question they prepared.
+### What we verified
+On the public site, we took a semester-off question through the three records, requested a real Firebase cloud response with App Check enforced, saved the next step and exported a calendar event. We checked the notebook at phone and desktop widths. The local-only test device reported its model unavailable; its editable archive question remained usable.
 
-### English demo outline (about two minutes)
-0:00 — Enter a real example about taking a semester off.  
-0:20 — Compare three sourced records and pick the class worth keeping.  
-0:45 — Use a compatible device to generate a private question. Show the actual source.  
-1:05 — Use a cloud-fallback test device and show a second real response with its source.  
-1:30 — Edit a next step, save the pack and export the reminder.  
-1:50 — Reopen the notebook. End on the question the student will take to their adviser.
-
-### Publication gate
-Before submission, verify the deployed model routes on supported hardware, insert the live demo URL and public GitHub/GitLab repository URL, and upload the English screen recording publicly to YouTube (under three minutes). Preserve the public test access through judging. Only claim platform routes actually demonstrated. No participant action or service usage figures have been inferred.
+### What comes next
+We want to sit down with students before and after an advising appointment and see which questions they actually asked, which ones they rewrote, and why.
