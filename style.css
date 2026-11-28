@@ -28,3 +28,12 @@
 .hero-purpose{font-size:clamp(17px,1.55vw,23px);line-height:1.42;max-width:29ch;margin:0 0 24px;color:#fffaf2;text-shadow:0 1px 5px #18181b}
 
 .brand small{display:block;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:.06em;margin-top:2px}
+
+.person-scene{height:100%;position:relative;border-bottom:1px solid currentColor}
+.scenery{position:absolute;right:1%;bottom:-1px;height:100%;width:74%}
+.scene-traveller{position:absolute;left:var(--travel,16%);bottom:-1px;height:77%;width:auto;overflow:visible;color:#f8f0df;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;fill:var(--cloth)}
+.tone-0{--cloth:#46516b}.tone-1{--cloth:#755457}.tone-2{--cloth:#435e57}
+.story-figure .far-leg,.story-figure .near-leg{transform-origin:15px 43px}
+.story-figure .near-arm{transform-origin:12px 30px}
+.story-figure .near-leg{transform:rotate(var(--stride,8deg))}
+.story-figure .far-leg,.story-figure .near-arm{transform:rotate(calc(-1 * var(--stride,8deg)))}
