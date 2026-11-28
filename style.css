@@ -37,3 +37,6 @@
 .story-figure .near-arm{transform-origin:12px 30px}
 .story-figure .near-leg{transform:rotate(var(--stride,8deg))}
 .story-figure .far-leg,.story-figure .near-arm{transform:rotate(calc(-1 * var(--stride,8deg)))}
+
+.adviser-question{margin:12px 0 26px;padding:16px 20px;background:#f4efe6;border-left:3px solid #936343}
+.adviser-question label{margin-top:0}.adviser-question textarea{display:block;width:100%;box-sizing:border-box;margin-bottom:0;font:normal 1.2rem/1.5 Georgia,serif;color:#302921;background:#fffdf8}
