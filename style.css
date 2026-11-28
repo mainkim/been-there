@@ -31,12 +31,8 @@
 
 .person-scene{height:100%;position:relative;border-bottom:1px solid currentColor}
 .scenery{position:absolute;right:1%;bottom:-1px;height:100%;width:74%}
-.scene-traveller{position:absolute;left:var(--travel,16%);bottom:-1px;height:77%;width:auto;overflow:visible;color:#f8f0df;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;fill:var(--cloth)}
-.tone-0{--cloth:#46516b}.tone-1{--cloth:#755457}.tone-2{--cloth:#435e57}
-.story-figure .far-leg,.story-figure .near-leg{transform-origin:15px 43px}
-.story-figure .near-arm{transform-origin:12px 30px}
-.story-figure .near-leg{transform:rotate(var(--stride,8deg))}
-.story-figure .far-leg,.story-figure .near-arm{transform:rotate(calc(-1 * var(--stride,8deg)))}
+.walk-chapter.card .ink-walker{position:absolute;left:var(--travel,16%);bottom:0;height:94%;width:auto;max-width:37%;margin:0;object-fit:contain;object-position:bottom;filter:drop-shadow(1px 2px 0 #29232040)}
+@media(max-width:720px){.person-scene .scenery{width:65%}.walk-chapter.card .ink-walker{height:98%}}
 
 .adviser-question{margin:12px 0 26px;padding:16px 20px;background:#f4efe6;border-left:3px solid #936343}
 .adviser-question label{margin-top:0}.adviser-question textarea{display:block;width:100%;box-sizing:border-box;margin-bottom:0;font:normal 1.2rem/1.5 Georgia,serif;color:#302921;background:#fffdf8}

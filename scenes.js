@@ -36,45 +36,11 @@ const scene = {
  nightingale:[ward,path('M2 147h28m-24-3 4-20h13l4 20z M10 122q-2-12 6-13 8-1 8 13 M12 133h8'),'A training ward and a hand lamp'],
  huang:[diner,path('M0 145h32v-24H0z M7 128h18v10H7z M4 116v5m7-5v5m7-5v5m7-5v5m-20 24v5m8-5v5m8-5v5'),'A roadside diner and a chip']
 };
-const glasses=path('M11 16h6v4h-6zm7 0h6v4h-6z');
-const hair={
- cap:path('M4 11l4-7 12-1 4 7 6 2H6z'),
- bun:path('M6 14q-9-1-5-8 4-4 9 1 7-8 14 1l1 5q-8-4-16 3z'),
- scholar:path('M2 11h26l-3-3-4-1-2-9-8 1-2 8-5 1z'),
- short:path('M5 14q-3-9 6-12 10-4 14 7-6 2-9-1l-5 5z')
-};
-const costumes={
- gates:['short',glasses,'jacket'],burry:['short','', 'coat'],kim:['scholar','','robe'],confucius:['scholar',path('M15 23q3 13 9 15l-1-15'),'robe'],jeong:['scholar','','robe'],buffett:['short',glasses,'jacket'],franklin:['bun',glasses,'coat'],bezos:['short','','jacket'],yi:['cap','','robe'],nightingale:['bun','','dress'],huang:['short',glasses,'jacket']
-};
-function reedStudent(){
- // A study-era silhouette: long hair, an open shirt, flared jeans and a folio.
- return '<g class="story-figure reed-student" stroke-width="1.25">'+
- '<g class="far-leg">'+path('M9 42l6 2-2 16-6 14 2 2-2 2-12-1 1-3 4-2 7-15z')+'</g>'+
- '<g class="near-leg">'+path('M13 44l8-2 3 16 4 12 3 3-1 3-11 1-1-2 3-4-7-14z')+'</g>'+
- path('M9 23l10-2 5 7 1 14 3 7-24 1 1-9z M10 27l4 6 4-8 3 5 2 15 M9 43l9 1')+
- path('M9 10q4-10 12-4 4 3 3 9l3 4-3 1-1 5-6 1-5-3-4-4z')+
- path('M4 20Q0 12 5 5q3-7 12-6 9 1 9 11-4-1-7-5 0 6-5 9l-1 9-5 4 1-4-7 2z')+
- path('M11 30l3 6 12-1 4-3 3 3-4 4-16 3-6-7')+
- '<g transform="rotate(-11 25 42)">'+path('M21 33h12v20H20z M23 35v15')+'</g></g>';
-}
-function figure(id){
- if(id==='jobs')return reedStudent();
- const [style,detail,garment]=costumes[id];
- const long=['robe','dress','coat'].includes(garment);
- const hem=long?59:46;
- return '<g class="story-figure" stroke-width="1.45">'+
- '<g class="far-leg">'+path('M10 43l2 15-6 15-5 2 1 2h9l10-19 1-14z')+'</g>'+
- '<g class="near-leg">'+path('M15 42l7 15 6 16 6 2-1 2H23l-8-17-8-13z')+'</g>'+
- path('M8 26l8-3 7 3q4 9 2 17l'+(long?'5':'1')+' '+(hem-43)+'q-12 4-26 0l3-20z')+
- (garment==='jacket'?path('M11 26l4 10 6-10m-5 9v10m5-5h4'):garment==='robe'?path('M8 28l12 11-9 18m-5-16h18'):garment==='dress'?path('M8 31l9 7 6-8m-14 11h15m-7 3 3 13'):path('M10 26q6 6 12 0'))+
- path('M6 14q0-10 10-10 8 0 9 10l3 4-3 1-1 5-7 1-2 3-6-3 1-5z')+hair[style]+detail+
- '<g class="near-arm">'+path('M10 29q4-2 6 3l4 9 9-2 2 3-13 5-8-11')+'</g></g>';
-}
 export function personScene(id,topic){
  let [building,object,description]=scene[id];
  if(id==='buffett'&&topic==='fail'){building=hall;description='A university hall and a ledger';}
  const studio=id==='jobs';
  const rural=['confucius','yi','jeong','kim'].includes(id);
  const backdrop=studio?path('M5 132q32-19 44-49t-3-22q-20 18-16 45t44 14q20-9 38-32'):rural?ridge: id==='buffett'&&topic!=='fail'?group(52,40,houses,.73):group(62,150,elm,.7);
- return '<div class="person-scene" role="img" aria-label="'+description+'"><svg class="scenery" viewBox="0 0 390 154" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g opacity=".45" stroke-width="1.05">'+backdrop+'</g><g stroke-width="1.5">'+group(174,0,building)+group(95,0,object)+(studio?group(315,0,path('M0 148l8-57 35-4-6 61z M14 124q3-24 10-23t3 23m-14-7 15-1')):group(348,150,elm,.52))+'</g><path d="M0 150h390" opacity=".6"/></g></svg><svg class="scene-traveller" viewBox="-3 -5 42 86" aria-hidden="true">'+figure(id)+'</svg></div>';
+ return '<div class="person-scene" role="img" aria-label="'+description+'"><svg class="scenery" viewBox="0 0 390 154" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g opacity=".45" stroke-width="1.05">'+backdrop+'</g><g stroke-width="1.5">'+group(174,0,building)+group(95,0,object)+(studio?group(315,0,path('M0 148l8-57 35-4-6 61z M14 124q3-24 10-23t3 23m-14-7 15-1')):group(348,150,elm,.52))+'</g><path d="M0 150h390" opacity=".6"/></g></svg><img class="ink-walker" src="/art/walkers/'+id+'.webp" alt=""></div>';
 }

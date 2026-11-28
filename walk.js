@@ -6,7 +6,6 @@ function paintWalk() {
     const box = chapter.getBoundingClientRect();
     if (box.bottom < 0 || box.top > innerHeight) continue;
     const progress = reduced.matches ? .33 : Math.max(.06, Math.min(.94, .28 - box.top / innerHeight * .68));
-    chapter.style.setProperty('--stride', Math.sin(progress * 34) * 15 + 'deg');
     chapter.style.setProperty('--travel', (progress * 56) + '%');
   }
 }
