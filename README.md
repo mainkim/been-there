@@ -37,4 +37,4 @@ ai.js initializes Firebase App Check before Firebase AI Logic. A user gesture in
 
 The Korean prototype supplied the decision archive, interaction concept and cover art. The English edition introduces a new interface, English records and questions, device-only and consent-based hybrid generation, SDK route attribution, App Check integration and an English judging workflow. Built with Codex and official Firebase hybrid documentation and Firebase agent skill guidance. No audience size or outcome claims.
 
-Original project code is licensed under Apache 2.0. Library licenses remain with their respective packages. Third-party photographs have separate attribution and licenses in public/credits.html.
+Original project code is licensed under Apache 2.0. Library licenses remain with their respective packages. The project’s Apache license excludes third-party photographs. The supplied Burry portrait has unconfirmed attribution and licensing. Other photographs have separate attribution and licenses in public/credits.html.

@@ -26,7 +26,7 @@ function show(){
  }else if(page==='records'&&topic){
  view.innerHTML=topic[3].map(([id,title,q,override],i)=>{
    const [name,fact,cite,url]=people[id];
-   const portrait=id==='burry'?'<div class="monotype" aria-label="Michael Burry">MB</div>':'<img class="face" src="/art/'+id+'.jpg" alt="Portrait of '+escape(name)+'">';
+   const portrait='<img class="face" src="/art/'+id+'.jpg" alt="Portrait of '+escape(name)+'">';
    const path=id==='curie'?'<div class="paris"><img class="city" src="/art/paris.svg" alt=""><img class="curie" src="/art/curie-walk.svg" alt=""></div>':personScene(id,topic[0]);
    return '<article class="walk-chapter card tone-'+i+'" id="chapter-'+i+'"><div class="chapter-top"><a href="#ask">← Questions</a><span>'+escape(topic[1])+'</span></div><div class="chapter-body"><div>'+portrait+'<p class="byline">'+escape(name)+'</p><h2>'+escape(title)+'</h2></div><div class="account"><p>'+escape(override||fact)+'</p><small>'+(url?'<a href="'+url+'" target="_blank" rel="noreferrer">'+escape(cite)+' ↗</a>':escape(cite))+'</small>'+button('Take this question →','data-person="'+i+'"')+'</div></div><div class="landscape">'+path+'</div><nav class="stops" aria-label="Three paths">'+topic[3].map(([pid],idx)=>'<button data-stop="'+idx+'" '+(idx===i?'aria-current="step"':'')+'>'+escape(people[pid][0])+'</button>').join('')+'</nav></article>';
  }).join('')+'<footer><a href="/credits.html">Portrait credits</a></footer>';
