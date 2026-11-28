@@ -6,6 +6,8 @@ A student considering a semester away can read how three people approached work 
 
 [Open the public web app](https://hackathon-b4455.web.app). No sign-in is required.
 
+[Watch the 1:29 demo on YouTube](https://youtu.be/K0JbLljk9xA)
+
 ![Been There opening screen](docs/entrance.jpg)
 
 ![Explore a path through the archive](docs/archive.jpg)

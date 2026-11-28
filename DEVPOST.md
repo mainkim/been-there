@@ -8,6 +8,8 @@
 
 [Try Been There](https://hackathon-b4455.web.app) · [Public source code](https://github.com/mainkim/crossroads-hybrid)
 
+[Watch the 1:29 demo on YouTube](https://youtu.be/K0JbLljk9xA)
+
 ### Inspiration
 “Should I take a semester off?” can mean “Can I afford to stay?” or “Will I lose the one class I love?” Students often arrive at a meeting with the first question when the second would get them a more useful answer.
 
